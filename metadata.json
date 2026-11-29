@@ -1,0 +1,19 @@
+{
+  "name": "Certificado Cliente Frecuente",
+  "symbol": "CERT",
+  "description": "Reconocimiento oficial por alcanzar la meta de compras en nuestra tienda.",
+  "image": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+  "attributes": [
+    { "trait_type": "Nivel", "value": "Oro" },
+    { "trait_type": "Programa", "value": "Recompensas Solana" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
